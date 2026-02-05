@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Ewoma</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Persistent audio -->
+<audio id="bgMusic" loop>
+  <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Page 1: Hero -->
+<section id="page1" class="page active" onclick="startMusic()">
+  <div class="card fade-in">
+    <h1>Happy Birthday, Ewoma 💖</h1>
+    <p>I made this little space specially for you</p>
+    <button onclick="showPage('page2')">Open Your Surprise</button>
+  </div>
+</section>
+
+<!-- Page 2: Message -->
+<section id="page2" class="page" style="display:none;">
+  <div class="card fade-in" onclick="startMusic()">
+    <h2>Just For You Love❤️</h2>
+    <p>
+      From the moment you came into my life, everything looked brighter.
+      Your smile does things I can't explain, fr.
+      Today isn’t just your birthday, it’s a reminder of how special you are.
+      Thank you for all the support you have shown me since we have known each other, I truly am grateful.
+      I hope this year brings you peace, laughter, and everything your heart secretly wishes for.
+    </p>
+    <button onclick="showPage('page3')">See Something Special</button>
+  </div>
+</section>
+
+<!-- Page 3: Gallery -->
+<section id="page3" class="page" style="display:none;">
+  <h2>Little Moments we Share, Big Meaning</h2>
+
+  <div class="gallery">
+    <div class="photo-card fade-in-on-scroll">
+      <img src="image1.jpg" alt="Memory 1">
+      <p>Your smile lights up my world and my day, this particular photo is goated❤️!!!!</p>
+    </div>
+
+    <div class="photo-card fade-in-on-scroll">
+      <img src="image2.jpg" alt="Memory 2">
+      <p>All the moments we shared, I will never forget❤️</p>
+    </div>
+
+    <div class="photo-card fade-in-on-scroll">
+      <img src="image3.jpg" alt="Memory 3">
+      <p>The first time I slept at a hospital was because of you this chicken</p>
+    </div>
+
+    <div class="photo-card fade-in-on-scroll">
+      <img src="image4.jpg" alt="Memory 4">
+      <p>Na to sleep you sabiiiii</p>
+    </div>
+
+    <div class="photo-card fade-in-on-scroll">
+      <img src="image5.jpg" alt="Memory 5">
+      <p>See mouth like tuwo bowl</p>
+    </div>
+
+    <div class="photo-card fade-in-on-scroll">
+      <img src="image6.jpg" alt="Memory 6">
+      <p>This day you made tears drop from my eyes❤️.</p>
+    </div>
+  </div>
+
+  <h3 class="final-text">I’m really grateful you exist. We have shared a lot of memories, these are just a few. Happy Birthday ❤️</h3>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
